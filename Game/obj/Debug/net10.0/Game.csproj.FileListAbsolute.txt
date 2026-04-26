@@ -1,0 +1,14 @@
+/Users/samadli_666/RiderProjects/Game/Game/bin/Debug/net10.0/Game
+/Users/samadli_666/RiderProjects/Game/Game/bin/Debug/net10.0/Game.deps.json
+/Users/samadli_666/RiderProjects/Game/Game/bin/Debug/net10.0/Game.runtimeconfig.json
+/Users/samadli_666/RiderProjects/Game/Game/bin/Debug/net10.0/Game.dll
+/Users/samadli_666/RiderProjects/Game/Game/bin/Debug/net10.0/Game.pdb
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.AssemblyInfoInputs.cache
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.AssemblyInfo.cs
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.csproj.CoreCompileInputs.cache
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.dll
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/refint/Game.dll
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.pdb
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/Game.genruntimeconfig.cache
+/Users/samadli_666/RiderProjects/Game/Game/obj/Debug/net10.0/ref/Game.dll
